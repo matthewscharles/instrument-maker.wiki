@@ -38,15 +38,18 @@ Yes! I am definitely not the first person to do something like this. I'm drawing
 
 Not all dedicated to creating standalone instruments in this way (and by no means intended to be exhaustive), but you might like to check out some of these different angles on similar issues within the open source community:
 
-- http://automatonism.com/
-- http://www.jamoma.org/pd/
-- https://tidalcycles.org/
-- https://www.ableton.com/en/blog/beap-powerful-modules-max-live/
-- https://github.com/dktr0/estuary
-- https://www.drakemusic.org/blog/becky-morris-knight/making-instruments-in-the-classroom/
-- https://www.chrisballprojects.co.uk/sensilo-2/
-- https://sonic-pi.net/
-- http://instrumentslab.org/research/accessible-instruments.html
-- https://www.bareconductive.com/shop/touch-board/
-- and of course http://blog.bela.io/
+- [http://automatonism.com/](http://automatonism.com/)
+- [http://www.jamoma.org/pd/](http://www.jamoma.org/pd/)
+- [https://tidalcycles.org/](https://tidalcycles.org/)
+- [https://www.ableton.com/en/blog/beap-powerful-modules-max-live/](https://www.ableton.com/en/blog/beap-powerful-modules-max-live/)
+- [https://github.com/dktr0/estuary](https://github.com/dktr0/estuary)
+- [https://www.drakemusic.org/blog/becky-morris-knight/making-instruments-in-the-classroom/](https://www.drakemusic.org/blog/becky-morris-knight/making-instruments-in-the-classroom/)
+- [https://www.chrisballprojects.co.uk/sensilo-2/](https://www.chrisballprojects.co.uk/sensilo-2/)
+- [https://sonic-pi.net/](https://sonic-pi.net/)
+- [http://instrumentslab.org/research/accessible-instruments.html](http://instrumentslab.org/research/accessible-instruments.html)
+- [https://www.bareconductive.com/shop/touch-board/](https://www.bareconductive.com/shop/touch-board/)
+- and of course [http://blog.bela.io/](http://blog.bela.io/)
 
+### I'm new to GitHub. How do I use this?
+
+For now, it might be worth taking a look at this link: [https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV]( https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
